@@ -4,6 +4,26 @@
 
 **Response Data** - Format: JSONAPI. Attributes: name, location (address + coordinates), timestamp, status(1-10)
 
+**Example**
+
+```
+{
+    "data": [
+      {
+        "id": "161",
+        "type": "stores",
+        "attributes": {
+            "name": "Continente Cedofeita",
+            "group": "Continente",
+            "address": "Rua de Cedofeita, 4000, Porto",
+            "coordinates": [2.2323, 1.2323],
+            "capacity": 150,
+            "details": "Aberto das 8 às 20, excepto aos fins-de-semana"  
+      },
+    ...
+    ]
+}        
+```
 
 ***
 
@@ -13,13 +33,49 @@
 
 **Response Data** - Format: JSONAPI. Attributes: Same as before, but with only one element 
 
+
+**Example**
+
+```
+{
+    "data":
+      {
+        "id": "161",
+        "type": "stores",
+        "attributes": {
+            "name": "Continente Cedofeita",
+            "group": "Continente",
+            "address": "Rua de Cedofeita, 4000, Porto",
+            "coordinates": [2.2323, 1.2323],
+            "capacity": 150,
+            "details": "Aberto das 8 às 20, excepto aos fins-de-semana"  
+      }
+}        
+```
+
 ***
 
-**Endpoint** - POST `/stores/:id/going`
+**Endpoint** - POST `/status-user-commitment-users`
 
 **Description** - Notifies the server that the user is planning on going to a specific store
 
 **Request Data** - JSONAPI format. Timestamp, expected time to go, expected visit duration
+
+**Request Example**
+
+```
+{
+    "data":
+      {
+        "type": "status-user-commitment-users",
+        "attributes": {
+            "store-id": 1,
+            "posted-at": "2020-03-18 10:30",
+            "start-at": "2020-03-18 11:00",
+            "duration": 20
+      }
+}        
+```
 
 **Authorization Header** - JWT
 
@@ -27,11 +83,27 @@
 
 ***
 
-**Endpoint** - POST `/stores/:id/check-in`
+**Endpoint** - POST `/status-user-crowdsource-users`
 
 **Description** - Notifies the server of the current status of the store
 
-**Request Data** - JSONAPI format. Timestamp, value (1-10)
+**Request Data** - JSONAPI format. Timestamp, value (0-10, 0: empty, 10: full)
+
+**Request Example** 
+
+```
+{
+    "data":
+      {
+        "type": "status-user-crowdsource-users",
+        "attributes": {
+            "store-id": 1,
+            "status": 5,
+            "queue": 0,
+            "posted-at": "2020-03-18 11:00"
+      }
+}        
+```
 
 **Authorization Header** - JWT
 
