@@ -1,8 +1,8 @@
-**Endpoint** - GET `/stores?location=x,y` 
+**Endpoint** - GET `/stores?filter[location]=lat,long` 
 
 **Description** - Retrieves a list of stores within a radius R (to be defined) from the sent location.
 
-**Response Data** - Format: JSONAPI. Attributes: name, location (address + coordinates), timestamp, status(1-10)
+**Response Data** - Format: JSONAPI. Attributes: name, location (address + coordinates), timestamp
 
 **Example**
 
@@ -50,6 +50,33 @@
             "capacity": 150,
             "details": "Aberto das 8 às 20, excepto aos fins-de-semana"  
       }
+}        
+```
+
+***
+
+**Endpoint** - GET `/status?filter[store.id]=1,2,3,4,5,6` 
+
+**Description** - Retrieves a list of of status for the stores listed.
+
+**Response Data** - Format: JSONAPI. Attributes: status, queue_status, updated_time, valid_until
+
+**Example**
+
+```
+{
+    "data": [
+      {
+        "id": "161",
+        "type": "status",
+        "attributes": {
+            "status": 5,
+            "queue_status": 0,
+            "updated-time": "2020-03-18 11:00",
+            "valid-until": "2020-03-18 11:30" 
+      },
+    ...
+    ]
 }        
 ```
 
