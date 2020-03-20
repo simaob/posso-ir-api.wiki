@@ -55,7 +55,7 @@
 
 ***
 
-**Endpoint** - GET `/status?filter[store.id]=1,2,3,4,5,6` 
+**Endpoint** - GET `/status-crowdsources?filter[store.id]=1,2,3,4,5,6` 
 
 **Description** - Retrieves a list of of status for the stores listed.
 
@@ -68,7 +68,7 @@
     "data": [
       {
         "id": "161",
-        "type": "status",
+        "type": "status-crowdsources",
         "attributes": {
             "status": 5,
             "queue_status": 0,
@@ -82,7 +82,7 @@
 
 ***
 
-**Endpoint** - POST `/status-user-commitment-users`
+**Endpoint** - POST `/status-commitment-users`
 
 **Description** - Notifies the server that the user is planning on going to a specific store
 
@@ -94,7 +94,7 @@
 {
     "data":
       {
-        "type": "status-user-commitment-users",
+        "type": "status-commitment-users",
         "attributes": {
             "store-id": 1,
             "posted-at": "2020-03-18 10:30",
@@ -110,7 +110,7 @@
 
 ***
 
-**Endpoint** - POST `/status-user-crowdsource-users`
+**Endpoint** - POST `/status-crowdsource-users`
 
 **Description** - Notifies the server of the current status of the store
 
@@ -122,7 +122,7 @@
 {
     "data":
       {
-        "type": "status-user-crowdsource-users",
+        "type": "status-crowdsource-users",
         "attributes": {
             "store-id": 1,
             "status": 5,
