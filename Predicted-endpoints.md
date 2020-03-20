@@ -55,7 +55,7 @@
 
 ***
 
-**Endpoint** - GET `/status-crowdsources?filter[store.id]=1,2,3,4,5,6` 
+**Endpoint** - GET `/status-crowdsources?filter[store_id]=1,2,3,4,5,6` 
 
 **Description** - Retrieves a list of of status for the stores listed.
 
