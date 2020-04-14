@@ -136,3 +136,61 @@
 
 **Response Data** - Format: JSONAPI. Attributes: Store.
 
+***
+
+**Endpoint** - GET `/my-stores`
+
+**Key header**- My key
+
+**Description** - Returns the stores the user manages
+
+**Response Example** 
+
+```
+{
+    "data": [
+      {
+        "id": "161",
+        "type": "stores",
+        "attributes": {
+            "name": "Continente Cedofeita",
+            "group": "Continente",
+            "address": "Rua de Cedofeita, 4000, Porto",
+            "coordinates": [2.2323, 1.2323],
+            "capacity": 150,
+            "details": "Aberto das 8 às 20, excepto aos fins-de-semana"  
+      },
+    ...
+    ]
+}        
+```
+
+***
+
+**Endpoint** - POST `/status-storeowners`
+
+**Key header**- My key
+
+**Description** - Set the status for the store owner
+
+**Request Data** - JSONAPI format. Timestamp, value (0-10, 0: empty, 10: full)
+
+**Request Example** 
+
+```
+{
+    "data":
+      {
+        "type": "status-storeowners",
+        "attributes": {
+            "store-id": 1,
+            "status": 5,
+            "queue": 0,
+            "posted-at": "2020-03-18 11:00"
+      }
+}        
+```
+
+**Authorization Header** - JWT
+
+**Response Data** - Format: JSONAPI. Attributes: Store.
