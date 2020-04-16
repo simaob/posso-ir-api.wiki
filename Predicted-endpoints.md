@@ -138,9 +138,9 @@
 
 ***
 
-**Endpoint** - GET `/my-stores`
+**Endpoint** - GET `/stores`
 
-**Key header**- My key
+**Key header**- StoreOwnerCode
 
 **Description** - Returns the stores the user manages
 
@@ -169,7 +169,7 @@
 
 **Endpoint** - POST `/status-storeowners`
 
-**Key header**- My key
+**Key header**- StoreOwnerCode
 
 **Description** - Set the status for the store owner
 
@@ -181,7 +181,7 @@
 {
     "data":
       {
-        "type": "status-storeowners",
+        "type": "status-store-owners",
         "attributes": {
             "store-id": 1,
             "status": 5,
