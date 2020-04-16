@@ -167,7 +167,7 @@
 
 ***
 
-**Endpoint** - POST `/status-storeowners`
+**Endpoint** - POST `/status-store-owners`
 
 **Key header**- StoreOwnerCode
 
