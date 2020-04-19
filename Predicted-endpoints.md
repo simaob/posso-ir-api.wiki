@@ -194,3 +194,34 @@
 **Authorization Header** - JWT
 
 **Response Data** - Format: JSONAPI. Attributes: Store.
+
+***
+
+# External API
+
+***
+
+**Endpoint** - POST `/status-phone`
+
+**Authorization header**- JWT
+
+**Description** - Set the status for the store owner (sent through an external API)
+
+**Request Data** - JSONAPI format. Timestamp, value (0-10, 0: empty, 10: full)
+
+**Request Example** 
+
+```
+{
+    "phone": "00351912345678",
+    "status": 0
+}        
+```
+
+**Response Data**
+
+```
+{message: "Added status for store: #{store.id}"}
+```
+
+
