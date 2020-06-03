@@ -197,6 +197,79 @@
 
 ***
 
+# Auth
+
+***
+
+**Endpoint** - POST `/register`
+
+**Authorization header**- JWT
+
+**Description** - Registers a new user
+
+**Request Data** - JSONAPI format.
+
+**Request Example** 
+
+```
+{
+    "email": "test@example.com",
+    "password": "password,
+    "phone": "+351123456789"
+}        
+```
+
+**Response Data**
+
+```
+{message: "User created successfully"} status: 201
+```
+
+**Endpoint** - POST `/login`
+
+**Authorization header**- JWT
+
+**Description** - Logs in a user
+
+**Request Data** - JSONAPI format.
+
+**Request Example** 
+
+```
+{
+    "email": "test@example.com",
+    "password": "password
+}        
+```
+
+**Response Data**
+
+```
+{message: "Login successful"} status: 200
+```
+
+**Endpoint** - POST `/logout`
+
+**Authorization header**- JWT
+
+**Description** - Logs out the user
+
+**Request Data** - JSONAPI format.
+
+**Request Example** 
+
+```
+{
+    "email": "test@example.com"
+}        
+```
+
+**Response Data**
+
+```
+{message: "user logged out"} status: 200
+```
+
 # External API
 
 ***
