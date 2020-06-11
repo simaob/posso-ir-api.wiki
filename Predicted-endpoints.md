@@ -27,6 +27,7 @@
 }        
 ```
 
+
 **Endpoint** - GET `/random-stores?filter[location]=lat,long&filter[store-type]=store-type`
 
 **Description** - This endpoint works exactly like the `/stores` one, but randomizes attributes of the stores. Filtering still works the same.
