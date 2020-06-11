@@ -27,6 +27,36 @@
 }        
 ```
 
+**Endpoint** - GET `/random-stores?filter[location]=lat,long&filter[store-type]=store-type`
+
+**Description** - This endpoint works exactly like the `/stores` one, but randomizes attributes of the stores. Filtering still works the same.
+
+**Authorization Header** - JWT
+
+**Response Data** - Format: JSONAPI. Attributes: name, location (address + coordinates), timestamp
+
+**Example**
+
+```
+{
+    "data": [
+      {
+        "id": "161",
+        "type": "stores",
+        "attributes": {
+            "name": "Continente Cedofeita",
+            "group": "Continente",
+            "address": "Rua de Cedofeita, 4000, Porto",
+            "coordinates": [2.2323, 1.2323],
+            "capacity": 150,
+            "details": "Aberto das 8 às 20, excepto aos fins-de-semana"  
+      },
+    ...
+    ]
+}        
+```
+
+
 ***
 
 **Endpoint** - GET `/stores/:id`
