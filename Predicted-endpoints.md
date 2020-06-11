@@ -1,6 +1,8 @@
-**Endpoint** - GET `/stores?filter[location]=lat,long` 
+**Endpoint** - GET `/stores?filter[location]=lat,long&filter[store-type]=store-type`
 
-**Description** - Retrieves a list of stores within a radius R (to be defined) from the sent location.
+**Description** - Retrieves the 100 closest stores to the location defined by (lat,long). Filter `store-type` is optional, if passed it will filter the stores that have the selected type. The available types at the moment are: supermarket, pharmacy, restaurant, gas_station, bank, coffee, kiosk, other, atm, post_office, beach. If the type passed is `others` (notice plural, and not the available type `other`), the API will filter out `supermarket, pharmacy, restaurant, coffee, beach`, and return stores of the remaining types.
+
+**Authorization Header** - JWT
 
 **Response Data** - Format: JSONAPI. Attributes: name, location (address + coordinates), timestamp
 
