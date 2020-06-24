@@ -246,10 +246,18 @@
 
 ```
 {
-    "email": "test@example.com",
-    "password": "password,
-    "phone": "+351123456789"
-}        
+  "data": {
+    "type":"register",
+    "attributes": {
+      "name": "derp",
+      "email":"email@derp.com",
+      "password":"secret-password",
+      "checkbox-deco": true,
+      "checkbox-terms": true,
+      "checkbox-privacy": true
+    }
+  }
+}      
 ```
 
 **Response Data**
@@ -270,8 +278,13 @@
 
 ```
 {
-    "email": "test@example.com",
-    "password": "password
+  "data": {
+    "type":"login",
+    "attributes": {
+      "email":"email@derp.com",
+      "password":"secret-password"
+    }
+  }
 }        
 ```
 
@@ -293,8 +306,13 @@
 
 ```
 {
-    "email": "test@example.com"
-}        
+  "data": {
+    "type":"login",
+    "attributes": {
+      "email":"email@derp.com"
+    }
+  }
+}       
 ```
 
 **Response Data**
