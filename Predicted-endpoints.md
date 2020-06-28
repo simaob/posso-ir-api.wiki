@@ -288,11 +288,8 @@
 }        
 ```
 
-**Response Data**
+**Response Data** - Format: JSONAPI. Attributes: Favorites.
 
-```
-{message: "Login successful"} status: 200
-```
 
 **Endpoint** - POST `/logout`
 
@@ -320,6 +317,50 @@
 ```
 {message: "user logged out"} status: 200
 ```
+
+**Endpoint** - GET `/favorites`
+
+**Authorization header**- JWT
+
+**Description** - Returns the list of favorites for the user that made the request
+
+**Request Data** - JSONAPI format.
+
+**Response Data** - Format: JSONAPI. Attributes: Favorites.
+
+
+**Endpoint** - POST `/favorites`
+
+**Authorization header**- JWT
+
+**Description** - Adds a new favorite to user's list of favorites
+
+**Request Data** - JSONAPI format.
+
+**Request Example** 
+
+```
+{
+  "data": {
+    "type":"favorites",
+    "attributes": {
+      "store-id": 1
+    }
+  }
+}        
+```
+**Response Data** - Format: JSONAPI. Attributes: Favorite.
+
+
+**Endpoint** - DELETE `/favorites/:id`
+
+**Authorization header**- JWT
+
+**Description** - Deletes the favorite with id :id of the requester.
+
+**Request Data** - JSONAPI format.
+
+**Response Data** - No content on the response.
 
 # External API
 
