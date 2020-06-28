@@ -318,6 +318,12 @@
 {message: "user logged out"} status: 200
 ```
 
+***
+
+# Favorites
+
+***
+
 **Endpoint** - GET `/favorites`
 
 **Authorization header**- JWT
