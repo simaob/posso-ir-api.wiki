@@ -266,6 +266,8 @@
 {message: "User created successfully"} status: 201
 ```
 
+***
+
 **Endpoint** - POST `/login`
 
 **Authorization header**- JWT
@@ -290,6 +292,7 @@
 
 **Response Data** - Format: JSONAPI. Attributes: Favorites.
 
+***
 
 **Endpoint** - POST `/logout`
 
@@ -334,6 +337,7 @@
 
 **Response Data** - Format: JSONAPI. Attributes: Favorites.
 
+***
 
 **Endpoint** - POST `/favorites`
 
@@ -357,6 +361,7 @@
 ```
 **Response Data** - Format: JSONAPI. Attributes: Favorite.
 
+***
 
 **Endpoint** - DELETE `/favorites/:id`
 
