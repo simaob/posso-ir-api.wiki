@@ -291,6 +291,20 @@
 ```
 
 **Response Data** - Format: JSONAPI. Attributes: Favorites.
+```
+{
+    "data": [
+        {
+            "id": "2",
+            "type": "favorites",
+            "attributes": {
+                "store-id": 126358,
+                "user-id": 24
+            }
+        }
+    ]
+}
+```
 
 ***
 
@@ -336,6 +350,28 @@
 **Request Data** - JSONAPI format.
 
 **Response Data** - Format: JSONAPI. Attributes: Favorites.
+```
+{
+    "data": [
+        {
+            "id": "1",
+            "type": "favorites",
+            "attributes": {
+                "store-id": 126368,
+                "created-at": "2020-06-29T10:19:57.971Z"
+            }
+        },
+        {
+            "id": "2",
+            "type": "favorites",
+            "attributes": {
+                "store-id": 126358,
+                "created-at": "2020-06-29T10:20:52.797Z"
+            }
+        }
+    ]
+}
+```
 
 ***
 
@@ -360,6 +396,18 @@
 }        
 ```
 **Response Data** - Format: JSONAPI. Attributes: Favorite.
+```
+{
+    "data": {
+        "id": "1",
+        "type": "favorites",
+        "attributes": {
+            "store-id": 126368,
+            "user-id": 24
+        }
+    }
+}
+```
 
 ***
 
